@@ -1,0 +1,12 @@
+allowBuilds:
+  '@parcel/watcher': true
+  esbuild: true
+  puppeteer: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@puppeteer/browsers@3.2.6'
+  - miniflare@5.20261019.2-beta
+  - puppeteer-core@25.16.0
+  - puppeteer@25.16.0
+  - sass@1.106.1
+  - wrangler@4.152.0
