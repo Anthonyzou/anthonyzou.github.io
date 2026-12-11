@@ -3,10 +3,10 @@
   "version": "0.0.2",
   "description": "Resume",
   "scripts": {
-    "start": "node --trace-deprecation run.mjs -w",
-    "build": "node --trace-deprecation run.mjs",
-    "predeploy": "wrangler r2 object put website/index.html --file=index.html --remote",
-    "deploy": "wrangler r2 object put website/favicon.ico --file=favicon.ico --remote"
+    "start": "node run.mjs -w",
+    "build": "node run.mjs",
+    "predeploy": "cf r2 objects put 'index.html' --bucket-name website --file=index.html --content-type='text/html'",
+    "deploy": "cf r2 objects put 'favicon.ico' --bucket-name website --file=favicon.ico"
   },
   "repository": {
     "type": "git",
@@ -21,11 +21,11 @@
   "dependencies": {
     "lodash-es": "4.18.1",
     "pug": "3.0.4",
-    "puppeteer": "26.0.0",
-    "sass": "1.108.2",
-    "wrangler": "4.171.1"
+    "puppeteer": "26.1.0",
+    "sass": "1.109.0"
   },
   "devDependencies": {
-    "commander": "15.0.0"
+    "cf": "^1.1.0",
+    "commander": "15.1.0"
   }
 }
